@@ -1,8 +1,6 @@
-Self-proclaimed first-ever bitcoin investor, Roger Ver learned about bitcoin in 2011 and invested heavily. He has also invested publically in many cryptocurrency related businesses like Ripple Labs, Blockchain.info, BitPay, ShapeShift, Purse and Kraken and is very connected throughout the space. Ver earned the nickname "Bitcoin Jesus" in 2011-2013, in part because he originally preached Bitcoin's benefits to many in the "freedom movement", and partly because he wasn't your stereotypical computer nerd that liked bitcoin. He could go on MSM and talk about bitcoin well.
+Self-proclaimed, Bitcoin's first angel investor, Roger Ver bought his first coins in 2011 for under $1. He's very well connected due to his early angel investing in many cryptocurrency related businesses like Ripple Labs, Blockchain.info, BitPay, ShapeShift, Purse and Kraken and is very connected throughout the space. Ver earned the nickname "Bitcoin Jesus" pre-2013, because he was Bitcoin's most visible evangelist. Ver introduced bitcoin to many in the "freedom movement" and made early appearances on MSM.
 
-His early evangelism quickly turned into outright attacks on bitcoin itself after an embarrassing mistake with MtGox (below). These attacks took many forms, from publicly shaming virtuous Core developers, promoting existing altcoin attacks like Dash (darkcoin), using his influence to politicize a minor disagreement into a full blown conflict, sponsoring malicious propaganda campaigns and hostile takeover schemes, and supporting a hard fork that attempted to force a politically unpopular and technically dangerous security flaw into bitcoin disguised as a scaling solution.
-
-Among his public statements, Ver has supported every significant political movement Bitcoin, Bitcoin XT, Bitcoin Classic, Bitcoin Unlimited, Bitcoin Cash, and Bitcoin 2x. Each a failure to takeover Bitcoin. 
+His "Bitcoin Jesus" persona quickly faded as he became embroiled in several scandals in 2013. First was a purchase of ripple tokens (XRP) which Ripple Labs failed to report. This was a big deal, because Roger Ver is a convicted felon. In 2002, he was charged and convicted of the 
 
 ### Public Portfolio
 * Bitcoin.com - CEO, founder, owner
@@ -21,6 +19,10 @@ Among his public statements, Ver has supported every significant political movem
 * KryptoKit
 * Hive Web
 * Bitcoin Chip In
+
+His early evangelism quickly turned into outright attacks on bitcoin itself after an embarrassing mistake with MtGox (below). These attacks took many forms, from publicly shaming virtuous Core developers, promoting existing altcoin attacks like Dash (darkcoin), using his influence to politicize a minor disagreement into a full blown conflict, sponsoring malicious propaganda campaigns and hostile takeover schemes, and supporting a hard fork that attempted to force a politically unpopular and technically dangerous security flaw into bitcoin disguised as a scaling solution.
+
+Among his public statements, Ver has supported every significant political movement Bitcoin, Bitcoin XT, Bitcoin Classic, Bitcoin Unlimited, Bitcoin Cash, and Bitcoin 2x. Each a failure to takeover Bitcoin. 
 
 ### MtGox Saga
 In 2013, Ver was at the height of his popularity and bitcoin was making fantastic gains. MtGox was the biggest bitcoin exchange, home to approximately 75% of the worlds bitcoin trading volume at the time. MtGox was run by Mark Karpeles in Japan, where Ver also lived. There had been problems with the MtGox website for weeks and it all came to a head in late 2013.
