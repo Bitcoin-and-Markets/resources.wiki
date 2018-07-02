@@ -21,13 +21,17 @@ In 2006, Ver moved to Japan after his probation ended and in 2014 renounced his 
 
 Since this page is very negative of Roger Ver, it should be noted that he is a successful entrepreneur. We can also see glimpses of a personality that is unwilling to lose.  
 
-### Politics
-Roger Ver has been involved with politics since the age of 20. There's little information out there about his political activities until 2011, when he was running adds for Memory Dealers on Free Talk Live a liberty oriented radio talk show recorded in Keene, New Hampshire. At the time Keene was very hyped in the "liberty movement" because of the effort known as The Free State Project. 
+### Bitcoin
+Ver bought his first bitcoins in 2011 for under $1 after [learning about it](https://cointelegraph.com/news/meet-the-man-who-introduced-roger-ver-to-bitcoin) from [Free Talk Live](https://www.freetalklive.com/) in 2011 and immediately started investing. Gavin Andressen had personally introduced Bitcoin to one of the show's hosts, Mark Edge, over lunch. Ver started promoting Bitcoin as soon as he started buying it. He ran commercials for it on Free Talk Live.
 
-### His Bitcoin History
-Very bought his first coins in 2011 for under $1. He's very well connected due to his early angel investing in many cryptocurrency related businesses like Ripple Labs, Blockchain.info, BitPay, ShapeShift, Purse and Kraken and is very connected throughout the space. Ver earned the nickname "Bitcoin Jesus" pre-2013, because he was Bitcoin's most visible evangelist. Ver introduced bitcoin to many in the "freedom movement" and made early appearances on MSM.
+He's very well connected due to his early angel investing in many cryptocurrency related businesses like Ripple Labs, Blockchain.info, BitPay, ShapeShift, Purse and Kraken and is very connected throughout the space. Ver earned the nickname "Bitcoin Jesus" pre-2013, because he was Bitcoin's most visible evangelist. Ver introduced bitcoin to many in the "freedom movement" and made early appearances on MSM.
 
 His "Bitcoin Jesus" persona quickly faded as he became embroiled in several scandals in 2013. First was a purchase of ripple tokens (XRP) which Ripple Labs failed to report. This was a big deal, because Roger Ver is a convicted felon. In 2002, he was charged and convicted of the 
+
+### Politics
+Roger Ver has been involved with politics since the age of 20. There's little information out there about his political activities until 2011, when he was running adds for Memory Dealers on Free Talk Live, a liberty oriented radio talk show recorded in Keene, New Hampshire. At the time, Keene was very hyped in the "liberty movement" because of the effort known as [The Free State Project](https://www.fsp.org/), a centralized [minarchist](https://rationalwiki.org/wiki/Minarchism) organization. (I only mention the centralized Statist leanings here, because it highlights the difference between anarchism and crypto-anarchism from practical libertarianism.)
+
+Ver constantly recounts his introduction to his moral understanding of the State via Rothbard. He claims to be a Voluntaryist, yet Rothbard [called himself an anarchist](http://voluntaryist.com/anarchism/murray-rothbard-became-anarchist-not-voluntaryist/#.Wzp6IdJKiUk). This is a very subtle but very important insight I'll address below.
 
 ### Public Portfolio
 * Bitcoin.com - CEO, founder, owner
