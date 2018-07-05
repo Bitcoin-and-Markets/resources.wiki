@@ -1,4 +1,4 @@
-Mike Hearn is an infamous early bitcoin developer. He's most well-known for his control of the Bitcoin XT hard fork that never was and his ["Rage Quit"](https://blog.plan99.net/the-resolution-of-the-bitcoin-experiment-dabb30201f7) of Bitcoin Jan 14, 2016 ([archive](http://archive.is/V2Xiq)).
+Mike Hearn is an infamous early bitcoin developer. He's most well-known for his control of the Bitcoin XT hard fork that never was and his ["Rage Quit"](https://blog.plan99.net/the-resolution-of-the-bitcoin-experiment-dabb30201f7) of Bitcoin Jan 14, 2016 ([archive](http://archive.is/V2Xiq)). He is a former Google engineer until at least 2012, working on many programs there, eventually on their internal network, which Snowden said allowed a backdoor to the NSA. He currently works for R3CEV.
 
 # First Involvement
 I'd like to spend a couple paragraphs on Hearn's start in Bitcoin, because it is typical of his whole involvement, cloudy and filled with possible deception (in my opinion).
