@@ -1,5 +1,20 @@
-Mike Hearn is an infamous early bitcoin developer. He's most well-known for his control of the Bitcoin XT hard fork that never was and his "Rage Quit" of Bitcoin Jan 15, 2016.
+Mike Hearn is an infamous early bitcoin developer. He's most well-known for his control of the Bitcoin XT hard fork that never was and his ["Rage Quit"](https://blog.plan99.net/the-resolution-of-the-bitcoin-experiment-dabb30201f7) of Bitcoin Jan 14, 2016 ([archive](http://archive.is/V2Xiq)).
 
-# Early Involvement
-The exact time Mike Hearn first got involved in Bitcoin is a point of contention. Bitcoin's genesis block was Jan 3, 2009, and Mike Hearn recently published alleged emails between himself and Satoshi from Apr 2009. (link needed) [His bitcointalk account](https://bitcointalk.org/index.php?action=profile;u=2700) was set up on Dec 14, 2010. Bitcointalk itself was [founded](https://en.bitcoin.it/wiki/BitcoinTalk) a year earlier on Nov 22, 2009.
+# First Involvement
+I'd like to spend a couple paragraphs on Hearn's start in Bitcoin, because it is typical of his whole involvement, cloudy and filled with possible deception (in my opinion).
+
+The exact time Mike Hearn first got involved in Bitcoin is a point of contention. Since 2012, he's claimed that it was in April 2009, ["back when it was basically me and Satoshi. Then I left for a bit and came back."](https://www.youtube.com/watch?v=mD4L7xDNCmA) We don't have any unbiased evidence of this earlier involvement. It was at least as early as 2010, because [his bitcointalk account](https://bitcointalk.org/index.php?action=profile;u=2700) was set up on Dec 14, 2010. (Bitcointalk itself was [founded](https://en.bitcoin.it/wiki/BitcoinTalk) a year earlier on Nov 22, 2009.) And the first mention I could find anywhere is [Mar 2011](https://groups.google.com/forum/?pli=1#!topic/bitcoinj/lzXzfSyunVA) around the time he probably started working on BitcoinJ.
+
+So we know for sure that Mike Hearn began in bitcoin at least as far back as Dec 2010. The rub is because in 2017, Hearn released emails that allegedly show a conversation between himself and Satoshi from April 2009. It's highly dubious that these emails are legit. For one thing, they were kept private until 2017, **after** Hearn was working at R3CEV. They also contained words from Satoshi that would have been valuable for many of the hard fork attempts during the scaling conflict, particularly the effort Hearn spearheaded Bitcoin XT. Lastly, some of the points in the emails like when Hearn points out the possibility of GPUs and ASICs was way ahead of its time. The first mention of GPUs on bitcointalk was in 2010 (link needed) and Satoshi never mentioned ASICs.
+
+# Contributions
+Hearn's major contribution to the Bitcoin ecosystem was the initial development of widely used Java implementation called BitcoinJ in 2011.
+
+He worked on a long term project called Lighthouse, a trustless escrow service, that eventually launched, but never achieved any level of success.
+
+Hearn also suggested the name change of the reference client, from Bitcoin [QT](https://en.wikipedia.org/wiki/Qt_(software)) to Bitcoin Core in version 0.9.0.
+
+His first contribution to Bitcoin Core resulted in the fork of 2013.
+
+
 
