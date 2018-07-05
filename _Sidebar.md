@@ -5,5 +5,6 @@
 * [**Bitcoin History**](https://github.com/Bitcoin-and-Markets/resources/wiki/Bitcoin-History)
 * **People to Know**
   * [Roger Ver](https://github.com/Bitcoin-and-Markets/resources/wiki/Roger-Ver)
+  * [Mike Hearn](https://github.com/Bitcoin-and-Markets/resources/wiki/Mike-Hearn)
   * Dan Larimer
   * Marshall Long
