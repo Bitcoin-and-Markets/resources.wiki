@@ -7,7 +7,9 @@ Roger started his first business called Memory Dealers at the age of 19. Based i
 
 Along with RAM, Ver sold other products on the Memory Dealers website. One of those products is the source of neverending problems for him, putting him on the wrong side of the law, and placing him in prison for 10 months. The incident still plagues him, causing him multiple issues in his Bitcoin life, as well. In 2000 (pre-911), Ver was charged with, and [pleaded guilty to](https://www.justice.gov/archive/criminal/cybercrime/press-releases/2002/verPlea.htm), the felony of selling unlicensed fireworks (explosives) out of his apartment and shipping them without labeling them properly. His faithful fans are quick to say it was a victimless crime and critics are overreacting. However, it was not devoid of fraud and was clearly a dangerous activity. He was lucky there were no victims. **Roger Ver was immature (even for being in his early 20s) and unable to see the difference between civil disobedience and outright dangerous behavior.** This trend continues in his Bitcoin dealings, always misjudging what he's fighting and why, confusing means and ends.
 
-Roger conveniently blames the entirety of his misfortunes on the [reaction of a couple ATF agents](https://dailyanarchist.com/2012/11/12/bitcoin-venture-capitalist-roger-vers-journey-to-anarchism/#more-7416), claiming their view of his political beliefs was alone, the source of his trouble. 
+Roger conveniently blames the entirety of his misfortunes on the reaction of a couple ATF agents, claiming their view of his political beliefs was alone, the source of his trouble, but he is clearly lying.
+
+[Ver's Account](https://dailyanarchist.com/2012/11/12/bitcoin-venture-capitalist-roger-vers-journey-to-anarchism/#more-7416)
 
 > "They began looking into my background in the attempt to find dirt on me."
 
@@ -15,7 +17,59 @@ Roger conveniently blames the entirety of his misfortunes on the [reaction of a 
 
 > "The reasoning for the prosecution became crystal clear after a meeting with the US prosecuting attorney and the under cover ATF agents from the debate. In the meeting, my attorney told the prosecutor that selling store bought firecrackers on Ebay isn’t a big deal and that we can pay a fine and do some community service to be done with everything. When the prosecutor agreed that that sounded reasonable one of the ATF agents pounded his hand on the table and shouted “…but you didn’t hear the things that he said!” This summed up very clearly that they were angry about the things that I had said, not the things that I had done."
 
-Ver says he was singled out, but in the next sentence says everyone selling that product faced repercussions. He also doesn't make mention of storing the large fireworks in his apartment and sending them unmarked through the mail. Maybe he was the most dangerous offender? I don't doubt that most ATF agents are bad people, but he knew that going in, and likely a free market justice system would have been more harsh on him for endangering the public. Whatever the case, his words completely lack admission of public endangerment or wrongdoing. When added to his recent megalomania and fraudulent behavior, the image we get is of a bratty rich kid blaming others for the consequences of his dangerous actions.
+In the [Court Transcripts (#34)](https://www.plainsite.org/dockets/ua8j9ts9/california-northern-district-court/usa-v-ver/?) you can see the judge isn't putting up with Ver's slimy ways, calling out Ver's characteristically setting up plausible deniability. Great breakdown on reddit [here](https://www.reddit.com/r/Bitcoin/comments/5j6wly/proof_of_roger_ver_being_malicious_attacking/dbdxhe7/).
+
+> THE COURT: And has anyone threatened you in any way in order to cause you to plead guilty in this case?
+>
+> THE DEFENDANT: It depends on how you define "threaten," but I would say no, Your Honor.
+>
+> THE COURT: By "threat" what I mean is someone said if you don't plead guilty, you're going to be harmed or some member of your family will be harmed or something bad will happen to you apart from the legal process.
+> 
+> THE DEFENDANT: Nothing apart from the legal process, Your Honor.
+> 
+> THE COURT: So the threat that you were referring to is the threat you would receive more time in prison if you were to go to trial and be convicted?
+> 
+> THE DEFENDANT: That and additional charges, Your Honor.
+> 
+> THE COURT: And additional charges. Okay. So your decision to plead guilty has, in fact, been influenced by the possibility that you could receive additional charges and additional prison time; is that right?
+> 
+> THE DEFENDANT: Yes, Your Honor.
+> 
+> THE COURT: But there are no other threats of any kind or nature other than that?
+> 
+> THE DEFENDANT: None other than that, Your Honor.
+>
+> THE COURT: Are you presently under the influence of any drug or medication?
+> 
+> THE DEFENDANT: I've been taking cold medicine.
+> 
+> THE COURT: All right. Does the cold medicine affect your ability to understand what you're doing right now?
+> 
+> THE DEFENDANT: It might impair my ability to determine that. I feel pretty miserable. I have the flu currently.
+> 
+> THE COURT: Would it be better to do this a different day?
+> 
+> THE DEFENDANT: I'm prepared to do this today
+> 
+> THE COURT: Again, I don't want to have a problem later because on reflection you don't believe you understood what you were doing. Does the medicine you take affect your judgment to the extent that you don't understand the questions I'm asking you?
+> 
+> THE DEFENDANT: I don't think so, Your Honor.
+> 
+> THE COURT: All right. Does it affect your understanding of the importance of this particular proceeding?
+> 
+> THE DEFENDANT: I hope not, Your Honor. I'm sure my mental capacity isn't, you know, up to par compared to how it would be normally.
+> 
+> THE COURT: Well, I want to be clear here that if you have any doubt about your ability to comprehend and understand what's taking place we should -- we should do it another time. This is truly a case of haste makes waste. If you plead guilty today and decide two weeks from now that I really didn't mean to do that and if it hadn't been for that medicine I wouldn't have, it's going to be a very messy thing for everybody concerned especially you. So if you have any question in your mind about your ability to think clearly this morning, I will continue this to another day.
+> 
+> THE DEFENDANT: In all honesty I think that that might upset, you know, two of the attorneys present and I'm willing to sign today.
+> 
+> THE COURT: But, you see, I appreciate your concern for them, but if sometime in the future you have buyer's remorse about this plea agreement, to be very blunt about it, and you say, "I didn't understand what was happening and I didn't knowingly and intelligently give up my rights and I didn't understand the consequence of my plea," then that would have to be litigated. I don't want to create a situation where that's going to occur. So I have to ask you again if you have any doubt about your ability mentally to proceed this morning, then we should proceed at a different time.
+> 
+> THE DEFENDANT: I'm prepared to sign today. I feel I can do so knowingly and intelligently.
+> 
+> THE COURT: Okay. Let me then discuss with you the elements of each of these offenses ...
+
+I don't doubt that most ATF agents are bad people, but it's likely a free market justice system would have been _more harsh_ on him for endangering the public. Whatever the case, both his version of events and the official court transcripts show a pathological narcissist trying to wiggle out of admitting wrongdoing. When added to his recent megalomania and fraudulent behavior, the image of a dangerous personality begins to take shape.
 
 In 2005, Ver started another business called [Agilestar](http://agilestar.com/) to sell fibre optic transceivers, still in business as far as I can tell. In 2006, he moved to Japan after the probation for the felony ended. Then in 2014, he renounced his US Citizenship. 
 
@@ -33,7 +87,7 @@ There's little information out there about his political activities between 2000
 
 Ver constantly tells us his moral understanding of the State is based on Rothbard's work. However, he claims to be a Voluntaryist, where Rothbard [called himself an anarchist](http://voluntaryist.com/anarchism/murray-rothbard-became-anarchist-not-voluntaryist/#.Wzp6IdJKiUk). It's a very subtle, but very important insight. I find people often identify as Voluntaryists instead of anarchists, because they are sensitive to public opinion. In Ver's case, this explanation fits, because he strives for political influence. Voluntaryists also tend to overemphasize their concern for coercion, while very narrowly defining fraud and forgiving [rent-seeking](https://en.wikipedia.org/wiki/Rent-seeking) almost entirely. That characterizes Roger's behavior in a nutshell.
 
-More broadly, Roger began investing and donating around the Bitcoin space in 2012 or thereabouts. One of his early donations was to the fledgling [Bitcoin Foundation](https://bitcoinfoundation.org/), where he took a seat on the Board of Directors. The Bitcoin Foundation was a political boondoggle from the start, struggling to find a role, but often deciding on the most political possible. Again, we see Ver striving for political influence.
+More specifically, some of Roger's early investing and donating around the Bitcoin space was into political organizations instituted to bring politics into Bitcoin. One such donation was to the fledgling [Bitcoin Foundation](https://bitcoinfoundation.org/), where he also took a seat on the Board of Directors. The Bitcoin Foundation was a political boondoggle from the start, struggling to find a role, but often deciding on the most political possible. Again, we see Ver striving for political influence.
 
 Ver's involvement with the Bitcoin Foundation was also another case of his close affiliation with criminal activity. The founding Board of Directors included infamous Mark Karpeles, Charlie Shrem, disgraced crony Peter Vessenes, and CIA mole Gavin Andressen. 
 
