@@ -45,10 +45,12 @@ Fiat money has been disastrous for culture. These are the direct and indirect co
 * Psychological problems
 * Insatiability
 * Ill-functioning diminishing marginal returns
+* Fragile economy
+* Effeminate men and society
+* Less ability to stand up to government intervention
 
 ### Degrades ethics of society
 * Time is money
 * Look for short cuts
 * Either you're getting ahead or falling behind
 * Look at others as 'How can you help me?'
-
