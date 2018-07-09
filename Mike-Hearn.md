@@ -1,5 +1,12 @@
 Mike Hearn is an infamous early bitcoin developer. He's most well-known for his control of the Bitcoin XT hard fork that never was and his ["Rage Quit"](https://blog.plan99.net/the-resolution-of-the-bitcoin-experiment-dabb30201f7) of Bitcoin Jan 14, 2016 ([archive](http://archive.is/V2Xiq)). He is a former Google engineer until at least 2012, working on many programs there, eventually on their internal network, which Snowden said allowed a backdoor to the NSA. He currently works for R3CEV.
 
+# Work History
+It appears Mike Hearn worked for [QinetiQ](https://www.ncsc.gov.uk/organisations/qinetiq), a company directly connected to British government and intelligence agencies, from 2002 to 2005. He would have definitely had a high level security clearance. During this time he signed [comments/posts](https://marc.info/?a=103519148400001&r=1&w=4) with his work email. QinetiQ is clearly listed on his [Google+ page](https://plus.google.com/+MikeHearn.about) ([archived](http://archive.is/L6FE1)), as well, but absent on his [linkedin profile](https://www.linkedin.com/in/mike-hearn-2523962/).
+
+Also on his linkedin profile we see he graduated Durham University in 2006 and went straight to work for Google, which matches another story from Mike here. No mention of working at QinetiQ. That's interesting, because he definitely worked there for more than a short term contract gig, since he was there for at least 3 years.
+
+At Google he worked in many different departments ending up at the Technical Lead in Switzerland when it was announced that Google convienently left a backdoor to NSA and other intelligence agencies in their system. He publically spoke out against it, but was let go by Google soon after. He's an advocate for balancing privacy with security.(more needed here)
+
 # First Involvement
 I'd like to spend a couple paragraphs on Hearn's start in Bitcoin, because it is typical of his whole involvement, cloudy and filled with possible deception (in my opinion).
 
