@@ -1,20 +1,35 @@
 Marshall "Mining Prince" Long
 
-Recently on Anarchist pitching EOS. Anarchast is a part of the trend of scammers in the libertarian space. Libers are gullible to scammers if the say the right things. They can always blame statists if it doesn't work out. This is a growing trend with non-bitcoin Austrians. We need to draw a stark line between neo-Austrians and passive or ap
+Some sources [here](https://bitcointalk.org/index.php?topic=1303147.0;all), [here](https://bitcointalk.org/index.php?topic=1690040.0)
 
-Back to Marshall, sources [here](https://bitcointalk.org/index.php?topic=1303147.0;all), [here](https://bitcointalk.org/index.php?topic=1690040.0)
+Marshall is one of the worst serial scammers in the Bitcoin space. He's a pure scammer, meaning he doesn't even try to create functioning businesses and services, they are from the outset meant to scam people. His scamming is so obvious that I'm surprised that he hasn't had more heat. In fact, his scams depend on him staying somewhat out of the limelight. So he's not out there trying to make big differences and grab headlines. He does just enough press to get idiots to invest. The best way to effect his is to shine some light on him.
 
-He's a pure scammer, and I'm surprised that he hasn't had more attention as such. It's crazy the number of scams he and his business partners are directly involved in. As I'm building this page out, I'm just going to list his claims and list the scams he's been involved with.
+Outrageous claims
 
-* Claims to have been in bitcoin since 2009
-* Being the largest miner in North America in 2015, off grid with near zero electricity cost.
-* Being very well connected in China mining scene, nicknamed “Mining Prince”.
-* Facilitating large OTC trades
-* Being CTO of the defunked exchange Crypsy
-* Being an owner of many other companies including a drone company in Ohio and a gym in Texas.
+* Been in bitcoin since 2009
+  * There's not records of him being in bitcoin prior to 2013
+  * He's been asked for any proof, like an address or a block id that he can sign to prove 2009
+  * There's record of Long being in Houston and being "bored" and into the drifting scene in 2012, no mention of bitcoin
+* Being the largest miner in North America
+  * Made this claim in 2015
+  * Claimed it was off grid with near zero electricity cost
+  * Many people on bitcoin talk searched for this mining farm
+  * Claim changed to the largest "hosting" miner in NA
+  * As people continued to press him on it, the claim changed again to simply a host
+  * Lastly, it now changed to being a "consultant" for enterprise level mining contracts
+  * There was never any mining, it was a pure money laundering scheme
+* Being very well connected in China mining scene
+  * He apparently created a nickname for himself over there, "Mining Prince"
+  * Married to a Chinese woman
 
-Scams he's been involved with
-* FinalHash - "owner of largest mining farm in NA" -> "largest host" -> "host" -> "consultant for corporate players." Basically a front for multiple scams. 
+Marshall's Scams
+
+* FinalHash
+  * This was Long's big mining scam
+  * Couldn't find much evidence of any mining at all
+  * Started shootoffs like Hashers United
+  * Could easily get involved with mining scams
+  *  
 * Betarigs - exited with lots of people trying to get their money back (Ahmed)
 * Paycoin (lots of evidence he conspired with Garza) 
 * GAW - selling/buying rigs for them
