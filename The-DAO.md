@@ -1,0 +1,3 @@
+"The DAO" played a primary role in the overall trajectory of the Ethereum project. Before the DAO, Ethereum was "the world computer" and full of childish imagination. After the DAO, Ethereum was a platform for Initial Coin Offerings (ICO) and tokens. The DAO shattered the idea of decentralized and immutable smart contracts and paved the way for the completecentralized apps
+
+A Decentralized Autonomous Organization (DAO) was first theorized in 2013 by Dan Larimer, but where his Bitshares had failed 
