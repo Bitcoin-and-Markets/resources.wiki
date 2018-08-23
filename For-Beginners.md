@@ -1,4 +1,4 @@
-These are some resources for people just getting started in bitcoin and learning about many of these topics for the first time. We recommend people take the time to get acquainted with the concepts and the technology before investing and this is a great place to start.
+These are some resources for people just getting started in bitcoin and learning about many of the topics for the first time. We recommend people take the time to get acquainted with the concepts and the technology before investing. This is a great place to start.
 
 ***
 
