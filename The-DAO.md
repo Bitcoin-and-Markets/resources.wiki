@@ -14,5 +14,13 @@ The 28-day crowdsale of DAO tokens began in May 2016 and quickly accumulated 14%
 
 # Who Was Involved
 
-Christoph Jentzsch
+Still working
+
+Christoph Jentzsch [linkedin](https://www.linkedin.com/in/cjentzsch/)
+
+Tual [linkedin](https://www.linkedin.com/in/stephantual/)
+
+Involving everyone [from slockit blog](https://blog.slock.it/vitalik-buterin-gavin-wood-alex-van-de-sande-vlad-zamfir-announced-amongst-stellar-dao-curators-44be4d12dd6e)
+
+
 
