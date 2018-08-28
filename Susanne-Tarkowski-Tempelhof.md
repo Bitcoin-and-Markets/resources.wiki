@@ -40,4 +40,6 @@ further.
 
 Tempelhof "sold a strategic communications company carrying out campaigns for the US Military in war-ravaged Afghanistan, and then a second one in Libya and Egypt during the Arab Spring." [Source](https://www.youtube.com/watch?v=owrXnfEGzhs&list=PL4MxK0pdLMf8sS86j0gf2mRFOVV0p3b2s) in description to her TED Talk. It's part of her resume that she participated in overthrowing governments. In a 2015 interview she said the following,
 
-> Hence, I went through a brief period of great self-doubt where I thought would I done for most of my 20s was pretty much either not very significant in terms of impact, or even at times straight out harmful. While Zuckerburg, through a computer in a dorm had done more of a positive impact than I could ever have dreamt of." Not exactly a great role-model, but you get the point.
+> Hence, I went through a brief period of great self-doubt where I thought would I done for most of my 20s was pretty much either not very significant in terms of impact, or even at times straight out harmful. While Zuckerburg, through a computer in a dorm had done more of a positive impact than I could ever have dreamt of.
+
+Not exactly a great role-model, but you get the point.
