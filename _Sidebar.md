@@ -8,5 +8,5 @@
   * [Mike Hearn](https://github.com/Bitcoin-and-Markets/resources/wiki/Mike-Hearn)
   * Dan Larimer
   * [Marshall Long](https://github.com/Bitcoin-and-Markets/resources/wiki/Marshall-Long)
-  * [Susanne Tarkoswki-Templehof](https://github.com/Bitcoin-and-Markets/resources/wiki/Susanne-Tarkoswki-Templehof)
+  * [Susanne Tarkoswki-Templehof](https://github.com/Bitcoin-and-Markets/resources/wiki/Susanne-Tarkowski-Tempelhof)
   * [The DAO](https://github.com/Bitcoin-and-Markets/resources/wiki/the-dao)
