@@ -67,3 +67,24 @@
 (Oct 31, 2008) – Satoshi Nakamoto; [Bitcoin: A Peer-to-peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf)
 
 (Jan 3, 2009) – Satoshi Nakamoto; Bitcoin launched “Chancellor on brink of second bailout for banks”
+
+_Still adding..._
+
+# **2010s**
+(Dec 27, 2014) - Bitcoin XT released by Mike Hearn
+
+(Jan 14, 2016) - Mike "MI5" Hearn Rage Quit
+
+(Mar 11, 2017) - Winklevoss COIN ETF denial
+
+(Aug 1, 2017) - Bcash Fork, Bitcoin Independence Day
+
+(Oct 23, 2017) - Bgold Fork
+
+(Nov 8, 2017) - NYA Segwit2x suspended with Final Steps [email](https://lists.linuxfoundation.org/pipermail/bitcoin-segwit2x/2017-November/000685.html) 
+
+(Dec 18, 2017) - CME futures contracts launch, CBOE's futures contracts launched a week earlier
+
+(Jun 16, 2018) - SEC makes an announcement that Bitcoin and Ethereum are not securities
+
+
